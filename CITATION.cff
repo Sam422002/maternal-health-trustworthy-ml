@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this audit or the deduplicated dataset split, please cite the manuscript and this repository."
+type: software
+title: "Maternal Health Risk: A Trustworthy ML Audit"
+authors:
+  - family-names: Roy
+    given-names: Soumyadeep
+    orcid: "https://orcid.org/0009-0005-7650-5624"
+    email: roysam422002@gmail.com
+    affiliation: "Post Graduate Department of Data Science, St. Xavier's College (Autonomous), Kolkata"
+date-released: "2026-04-25"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Sam422002/maternal-health-trustworthy-ml"
+keywords:
+  - maternal-health
+  - machine-learning
+  - data-leakage
+  - duplicate-detection
+  - probability-calibration
+  - threshold-optimisation
+  - shap
+  - trustworthy-ml
+preferred-citation:
+  type: article
+  title: "The Hidden Leakage in UCI Medical Benchmarks: A Duplicate-Row Audit of Maternal Health Risk Classification with Calibration and Cost-Sensitive Threshold Recovery"
+  authors:
+    - family-names: Roy
+      given-names: Soumyadeep
+      orcid: "https://orcid.org/0009-0005-7650-5624"
+  year: 2026
+  notes: "Manuscript under review at SN Computer Science"
